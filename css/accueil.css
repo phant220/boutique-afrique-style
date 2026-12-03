@@ -1,0 +1,29 @@
+.hero-accueil {
+  padding: 60px 24px;
+  text-align: center;
+  background-color: #f5efe2;
+}
+
+.phrase-presentation {
+  max-width: 600px;
+  margin: 12px auto 0;
+  font-size: 1.1rem;
+}
+.btn-catalogue {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 12px 24px;
+  background-color: #1f4d36;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.hero-accueil h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.btn-catalogue:hover {
+  background-color: #153625;
+}
