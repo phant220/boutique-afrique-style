@@ -1,0 +1,98 @@
+
+.contact-container {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.contact-container h1 {
+    text-align: center;
+    color: #222222;
+    margin-bottom: 15px;
+    font-size: 32px;
+}
+
+.contact-container > p {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.contact-container .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.contact-container input,
+.contact-container textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus {
+    outline: 2px solid #a86b32;
+    border-color: #a86b32;
+}
+
+.contact-container textarea {
+    resize: vertical;
+}
+
+.contact-container button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #a86b32;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-container button:hover {
+    background-color: #805025;
+}
+
+#feedback {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#feedback.error {
+    color: #dc2626;
+}
+
+#feedback.success {
+    color: #15803d;
+}
+
+@media (max-width: 600px) {
+    .contact-container {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    .contact-container h1 {
+        font-size: 25px;
+    }
+}
