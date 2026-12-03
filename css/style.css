@@ -1,0 +1,18 @@
+:root {
+  --couleur-principale: #1f4d36;
+  --couleur-accent: #c98a2c;
+  --couleur-fond: #faf7f2;
+  --couleur-texte: #222222;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  line-height: 1.6;
+}
