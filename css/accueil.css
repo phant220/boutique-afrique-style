@@ -1,0 +1,11 @@
+.hero-accueil {
+  padding: 60px 24px;
+  text-align: center;
+  background-color: #f5efe2;
+}
+
+.phrase-presentation {
+  max-width: 600px;
+  margin: 12px auto 0;
+  font-size: 1.1rem;
+}
