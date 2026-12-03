@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Catalogue — Boutique Afrique Style</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/catalogue.css">
 </head>
 <body>
   <header>
@@ -19,6 +20,54 @@
 
   <main>
     <h1>Catalogue — Boutique Afrique Style</h1>
+
+    <p class="panier" aria-live="polite">
+      Panier : <strong id="compteur-panier">0</strong> article(s)
+    </p>
+
+    <section class="produits" aria-label="Liste des produits">
+      <article class="produit">
+        <div class="produit-image" aria-hidden="true">👗</div>
+        <h2>Robe wax</h2>
+        <p class="prix">18 500 FCFA</p>
+        <button type="button" class="btn-panier">Ajouter au panier</button>
+      </article>
+
+      <article class="produit">
+        <div class="produit-image" aria-hidden="true">👔</div>
+        <h2>Chemise bazin</h2>
+        <p class="prix">15 000 FCFA</p>
+        <button type="button" class="btn-panier">Ajouter au panier</button>
+      </article>
+
+      <article class="produit">
+        <div class="produit-image" aria-hidden="true">👜</div>
+        <h2>Sac en pagne</h2>
+        <p class="prix">9 500 FCFA</p>
+        <button type="button" class="btn-panier">Ajouter au panier</button>
+      </article>
+
+      <article class="produit">
+        <div class="produit-image" aria-hidden="true">👡</div>
+        <h2>Sandales en cuir</h2>
+        <p class="prix">12 000 FCFA</p>
+        <button type="button" class="btn-panier">Ajouter au panier</button>
+      </article>
+
+      <article class="produit">
+        <div class="produit-image" aria-hidden="true">📿</div>
+        <h2>Collier de perles</h2>
+        <p class="prix">6 500 FCFA</p>
+        <button type="button" class="btn-panier">Ajouter au panier</button>
+      </article>
+
+      <article class="produit">
+        <div class="produit-image" aria-hidden="true">👒</div>
+        <h2>Chapeau tressé</h2>
+        <p class="prix">7 000 FCFA</p>
+        <button type="button" class="btn-panier">Ajouter au panier</button>
+      </article>
+    </section>
   </main>
 
   <footer>
@@ -26,5 +75,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/catalogue.js"></script>
 </body>
 </html>
