@@ -19,3 +19,11 @@
   border-radius: 6px;
   font-weight: bold;
 }
+.hero-accueil h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.btn-catalogue:hover {
+  background-color: #153625;
+}
